@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts: Cormorant Garamond (Titulares) y Plus Jakarta Sans (Lectura) -->
+  <!-- Google Fonts: Importar Dancing Script -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <title>Escribana Ma. Cecilia Machuca de Castriccini</title>
+</head>
+
+<body>
+  <header class="header-fixed" id="header">
+    <div class="header-container">
+
+      <!-- Logo e Identidad -->
+    <a href="#inicio" class="brand-logo" aria-label="Escribana Cecilia Machuca - Inicio">
+      <img src="imagen/logo.png" alt="Logo Escribana Cecilia Machuca" class="logo-img" width="45" height="45">
+      <div class="brand-info">
+        <span class="brand-title">ESCRIBANA</span>
+        <span class="brand-name">Ma. Cecilia Machuca de Castricini</span>
+      </div>
+    </a>
+
+      <!-- Navegación Principal -->
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#inicio" class="nav-link active">Inicio</a></li>
+          <li class="nav-item"><a href="#servicios" class="nav-link">Servicios</a></li>
+          <li class="nav-item"><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+          <li class="nav-item"><a href="#faq" class="nav-link">FAQ</a></li>
+          <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Botón de Acción Destacado (CTA) -->
+      <div class="header-cta">
+        <a href="#contacto" class="btn btn-primary">Solicitar Consulta</a>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. INICIO: HERO SECTION & BARRA DE VALOR -->
+    <section class="hero-section" id="inicio">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Seguridad jurídica y agilidad para tus trámites más importantes
+          </h1>
+          <p class="hero-subtitle">
+            Asesoramiento notarial integral con atención personalizada y transparente en Gobernador Crespo y todo el
+            Departamento San Justo.
+          </p>
+          <div class="hero-actions">
+            <a href="https://wa.link/jyjuyo"
+              class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer"
+              aria-label="Hablar por WhatsApp con la Escribanía">
+              <svg class="icon" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99 0-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z" />
+              </svg>
+              <span>Hablar por WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-image-wrapper">
+            <img src="Imagen/imagen1.jpg" alt="Escribana Cecilia Machuca en su oficina notarial" class="hero-img"
+              width="600" height="700">
+          </figure>
+        </div>
+      </div>
+
+      <!-- Barra de Confianza Rápida dentro del bloque de inicio -->
+      <div class="trust-bar" aria-label="Garantía y Credenciales">
+        <div class="container trust-container">
+          <div class="trust-item">
+            <div class="trust-icon"><img src= "Imagen/profile.png"></div>
+            <div class="trust-text">
+              <strong>Atención Personalizada</strong>
+              <span>Seguimiento directo en cada caso</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon"><img src="Imagen/clock2.png"></div>
+            <div class="trust-text">
+              <strong>Gestión Eficiente</strong>
+              <span>Tiempos optimizados y transparencia</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon"><img src="Imagen/hammer2.png"></div>
+            <div class="trust-text">
+              <strong>Matrícula N° 859</strong>
+              <span>Titular Registro N° 119</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SERVICIOS -->
+    <section class="services-section" id="servicios">
+      <div class="container">
+        <div class="section-header">
+          <h2>Servicios Notariales</h2>
+          <p>Soluciones jurídicas integrales adaptadas a particulares y empresas.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Tarjeta Inmobiliario -->
+          <article class="service-card">
+            <div class="card-icon"><img src="Imagen/home.png"></div>
+            <h3>Inmobiliario</h3>
+            <p>Acompañamiento seguro en la adquisición y disposición de bienes inmuebles.</p>
+            <ul class="service-list">
+              <li>Escrituras públicas</li>
+              <li>Compraventas</li>
+              <li>Donaciones</li>
+              <li>Testamentos</li>
+            </ul>
+          </article>
+
+          <!-- Tarjeta Corporativo -->
+          <article class="service-card">
+            <div class="card-icon"><img src="Imagen/office.png"></div>
+            <h3>Corporativo y Sociedades</h3>
+            <p>Instrumentación legal para el desarrollo y estructuración de negocios.</p>
+            <ul class="service-list">
+              <li>Actas constitutivas</li>
+              <li>Poderes y mandatos</li>
+              <li>Certificaciones digitales de firmas</li>
+              <li>Certificación de copias</li>
+            </ul>
+          </article>
+
+          <!-- Tarjeta Personal y Familiar -->
+          <article class="service-card">
+            <div class="card-icon"><img src="Imagen/user-group.png"></div>
+            <h3>Personal y Familiar</h3>
+            <p>Documentación preventiva y autorizaciones escritas con validez legal.</p>
+            <ul class="service-list">
+              <li>Certificación de firmas</li>
+              <li>Autorizaciones de viaje para menores</li>
+              <li>Autorizaciones de manejo</li>
+            </ul>
+          </article>
+
+          <!-- Tarjeta Certificaciones y Legalizaciones -->
+          <article class="service-card">
+            <div class="card-icon"><img src="Imagen/document.png"></div>
+            <h3>Certificaciones y Legalizaciones</h3>
+            <p>Gestión eficaz de trámites notariales ante organismos correspondientes.</p>
+            <ul class="service-list">
+              <li>Apostillados</li>
+              <li>Legalizaciones de documentos</li>
+              <li>Constataciones notariales</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="services-cta">
+          <a href="#contacto" class="btn btn-secondary">Consultar por otro trámite</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SOBRE MÍ -->
+    <section class="about-section" id="sobre-mi">
+      <div class="container about-container">
+        <div class="about-image-col">
+          <img src="Imagen/imagen1.jpg" alt="Escribana Ma. Cecilia Machuca de Castricini"
+            class="about-portrait" loading="lazy" width="500" height="600">
+        </div>
+        <div class="about-content-col">
+          <h2>Sobre Cecilia Machuca</h2>
+          <p class="about-text">
+            Con una sólida trayectoria profesional en el ámbito notarial, mi trabajo se enfoca en ofrecer un servicio
+            donde la precisión técnica y la empatía humana convergen. Entiendo que detrás de cada escritura, firma o
+            autorización hay un proyecto personal, familiar o patrimonial decisivo.
+          </p>
+          <p class="about-text">
+            Nos caracterizamos por un enfoque moderno e integral en la resolución de trámites, garantizando agilidad sin
+            perder la solidez jurídica que da tranquilidad a nuestros clientes.
+          </p>
+          <blockquote class="about-quote">
+            <p>“Mi objetivo es brindar la tranquilidad jurídica que necesitás, explicando cada paso en un lenguaje claro
+              y accesible.”</p>
+            <cite>— Esc. María Cecilia Machuca</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PREGUNTAS FRECUENTES (FAQ) -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <h2>Preguntas Frecuentes</h2>
+          <p>Respuestas claras a las dudas habituales antes de iniciar tu trámite.</p>
+        </div>
+
+        <div class="faq-accordion">
+          <details class="faq-item">
+            <summary class="faq-question">¿Qué documentación necesito presentar para certificar una firma?</summary>
+            <div class="faq-answer">
+              <p>Necesitás concurrir con tu Documento Nacional de Identidad (DNI) original y vigente. La firma debe
+                realizarse presencialmente ante la Escribana en el registro.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">¿Con cuánta anticipación debo solicitar una autorización de viaje para un
+              menor?</summary>
+            <div class="faq-answer">
+              <p>Recomendamos iniciar el trámite al menos una semana antes de la fecha del viaje para prever la
+                legalización o apostillado correspondiente según el destino.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">¿Puedo realizar consultas sobre compraventas o escrituras antes de firmar?
+            </summary>
+            <div class="faq-answer">
+              <p>Sí, brindamos asesoramiento preventivo revisando títulos y antecedentes del inmueble para asegurarnos
+                de que la operación sea totalmente segura antes de formalizarse.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTACTO -->
+    <section class="contact-section" id="contacto">
+      <div class="container">
+        <div class="section-header">
+          <h2>Contacto y Ubicación</h2>
+          <p>Estamos a tu disposición para coordinar tu consulta presencial o virtual.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Información de contacto y horarios -->
+          <div class="contact-info">
+            <div class="info-card">
+              <h3>Escribanía Cecilia Machuca</h3>
+              <ul class="info-list">
+                <li>
+                  <strong><img src="Imagen/map.png"> Dirección:</strong>
+                  <span>Belgrano N° 230 – Gobernador Crespo (Santa Fe)</span>
+                </li>
+                <li>
+                  <strong><img src="Imagen/clock.png"> Horarios de Atención:</strong>
+                  <span>Lunes a Viernes de 8:00 a 12:00 hs y de 16:00 a 19:00 hs</span>
+                </li>
+                <li>
+                  <strong><img src="Imagen/phone.png"> Teléfono / WhatsApp:</strong>
+                  <a href="https://wa.link/jyjuyo">+54 (3498) 537781</a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Mapa Interactivo Integrado -->
+            <div class="map-wrapper">
+              <iframe title="Ubicación de Escribanía Cecilia Machuca en Gobernador Crespo"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3423.8!2d-60.3700!3d-30.3600!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDIxJzM2LjAiUyA2M8KwMjInMTIuMCJX!5e0!3m2!1ses-419!2sar!4v1600000000000!5m2!1es-419!2sar"
+                width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Formulario Agenda tu Cita -->
+          <div class="contact-form-wrapper">
+            <form class="appointment-form" id="form-consulta" action="#" method="POST">
+              <h3>Agendá tu Cita</h3>
+
+              <div class="form-group">
+                <label for="nombre">Nombre Completo *</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Ej. Juan Pérez">
+              </div>
+
+              <div class="form-group">
+                <label for="telefono">Teléfono / WhatsApp *</label>
+                <input type="tel" id="telefono" name="telefono" required placeholder="Ej. 3498 123456">
+              </div>
+
+              <div class="form-group">
+                <label for="tramite">Tipo de Consulta *</label>
+                <select id="tramite" name="tramite" required>
+                  <option value="" disabled selected>Seleccioná una opción</option>
+                  <option value="inmobiliario">Trámite Inmobiliario (Escrituras/Compraventa)</option>
+                  <option value="corporativo">Corporativo / Empresas</option>
+                  <option value="certificacion">Certificación de Firmas / Documentos</option>
+                  <option value="autorizaciones">Autorizaciones (Viaje/Manejo)</option>
+                  <option value="otro">Otro trámite / Consulta general</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="mensaje">Detalle o Mensaje (Opcional)</label>
+                <textarea id="mensaje" name="mensaje" rows="3"
+                  placeholder="Contanos brevemente sobre tu consulta..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">Enviar Mensaje</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA (FOOTER) -->
+  <footer class="footer-institutional">
+    <div class="container footer-container">
+      <div class="footer-legal">
+        <p class="brand-legal">Escribana Ma. Cecilia Machuca de Castricini</p>
+        <p class="registry-legal">Titular Registro N° 119 – Matrícula N° 859 | Gobernador Crespo, Santa Fe</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#privacidad">Política de Privacidad</a>
+        <div class="social-links">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+            aria-label="Perfil de LinkedIn">LinkedIn</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+            aria-label="Perfil de Instagram">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <small>&copy; 2026 Escribana Ma. Cecilia Machuca de Castricini. Todos los derechos reservados.</small>
+        <p class="dev-text">
+        Desarrollado <span class="heart"> </span> por 
+        <a href="https://vaninatravesanidesign.com/" target="_blank" rel="noopener noreferrer" class="dev-link">
+         Vanina Travesani | Tech-Forge
+        </a>
+      </p>
+      </div>
+    </div>
+  </footer>

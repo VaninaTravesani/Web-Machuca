@@ -203,7 +203,8 @@ p {
 .nav-list {
   display: flex;
   list-style: none;
-  gap: 2.2rem;
+  gap: 1.5rem;
+  align-items: center;
 }
 
 .nav-link {
@@ -214,6 +215,7 @@ p {
   position: relative;
   transition: var(--transition);
   padding: 0.3rem 0;
+  white-space: nowrap;
 }
 
 .nav-link::after {
@@ -398,11 +400,16 @@ p {
 }
 
 /* ==========================================
-   6. SOBRE CECILIA MACHUCA
+   6. SOBRE CECILIA MACHUCA & SECCIONES ABOUT
    ========================================== */
 .about-section {
   padding: 6rem 0;
   background-color: var(--bg-container);
+}
+
+/* Variante para alternar fondos si se colocan dos about-section consecutivas */
+.about-section:nth-of-type(even) {
+  background-color: var(--bg-main);
 }
 
 .about-container {
@@ -416,6 +423,7 @@ p {
   width: 100%;
   border-radius: 8px;
   box-shadow: var(--shadow-soft);
+  object-fit: cover;
 }
 
 .about-content-col h2 {
@@ -451,7 +459,61 @@ p {
 }
 
 /* ==========================================
-   7. PREGUNTAS FRECUENTES (FAQ)
+   7. FORMACIÓN ACADÉMICA (ESTILO TARJETA INSTITUCIONAL)
+   ========================================== */
+.academic-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--accent-gold);
+  border-radius: 8px;
+  padding: 2rem 2.2rem;
+  box-shadow: var(--shadow-soft);
+  list-style: none;
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  transition: var(--transition);
+}
+
+.academic-card:hover {
+  box-shadow: var(--shadow-hover);
+  border-color: var(--border-subtle);
+  border-left-color: var(--accent-gold-hover);
+}
+
+.academic-card li {
+  position: relative;
+  padding-left: 1.6rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--text-primary);
+  transition: var(--transition);
+}
+
+.academic-card li::before {
+  content: "◆";
+  color: var(--accent-gold);
+  font-size: 0.65rem;
+  position: absolute;
+  left: 0;
+  top: 0.35rem;
+  transition: var(--transition);
+}
+
+.academic-card li:hover::before {
+  color: var(--accent-gold-hover);
+  transform: scale(1.2);
+}
+
+/* Separador sutil entre títulos académicos */
+.academic-card li:not(:last-child) {
+  padding-bottom: 1.1rem;
+  border-bottom: 1px dashed var(--border-subtle);
+}
+
+/* ==========================================
+   8. PREGUNTAS FRECUENTES (FAQ)
    ========================================== */
 .faq-section {
   padding: 6rem 0;
@@ -516,7 +578,7 @@ p {
 }
 
 /* ==========================================
-   8. CONTACTO Y UBICACIÓN
+   9. CONTACTO Y UBICACIÓN
    ========================================== */
 .contact-section {
   padding: 6rem 0;
@@ -625,7 +687,7 @@ p {
 }
 
 /* ==========================================
-   9. FOOTER Y CRÉDITOS
+   10. FOOTER Y CRÉDITOS
    ========================================== */
 .footer-institutional {
   background-color: var(--text-primary);
@@ -724,7 +786,41 @@ p {
 }
 
 /* ==========================================
-   10. RESPONSIVE DESIGN (MEDIA QUERIES)
+   11. MENÚ HAMBURGUESA & NAVEGACIÓN MÓVIL
+   ========================================== */
+.hamburger-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+  padding: 5px;
+  z-index: 1001;
+}
+
+.hamburger-toggle .bar {
+  width: 25px;
+  height: 3px;
+  background-color: var(--text-primary);
+  border-radius: 2px;
+  transition: var(--transition);
+}
+
+.hamburger-toggle.is-active .bar:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.hamburger-toggle.is-active .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger-toggle.is-active .bar:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* ==========================================
+   12. RESPONSIVE DESIGN (MEDIA QUERIES)
    ========================================== */
 
 /* --- Tablets y Pantallas Medianas (<= 992px) --- */
@@ -745,21 +841,50 @@ p {
     font-size: 2.4rem;
   }
 
-  .trust-container {
-    grid-template-columns: 1fr;
-  }
-
+  .trust-container,
   .services-grid {
     grid-template-columns: 1fr;
   }
 
+  /* Menú desplegable móvil */
+  .hamburger-toggle {
+    display: flex;
+  }
+
   .main-nav {
-    display: none; /* Oculta navegación de escritorio */
+    display: block;
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background-color: var(--bg-main);
+    border-bottom: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-hover);
+    padding: 2rem 0;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+    transition: var(--transition);
+  }
+
+  .main-nav.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .nav-link {
+    font-size: 1.1rem;
   }
 
   .about-portrait {
     max-height: 450px;
-    object-fit: cover;
   }
 }
 
@@ -783,11 +908,11 @@ p {
   }
 
   .brand-name {
-    font-size: 1.2rem;
+    font-size: 1.35rem;
   }
 
   .header-cta {
-    display: none; /* Oculta CTA para dar aire al header en móviles */
+    display: none;
   }
 
   .hero-title {
@@ -801,6 +926,17 @@ p {
   .service-card,
   .contact-form-wrapper {
     padding: 1.5rem;
+  }
+
+  /* Ajustes en Tarjeta de Formación para móvil */
+  .academic-card {
+    padding: 1.5rem 1.25rem;
+    gap: 1rem;
+  }
+
+  .academic-card li {
+    font-size: 0.9rem;
+    padding-left: 1.3rem;
   }
 
   .credits-container {
@@ -836,81 +972,24 @@ p {
     gap: 1rem;
   }
 }
-/* ==========================================
-   MENÚ HAMBURGUESA & DESPLEGABLE MÓVIL
-   ========================================== */
-
-/* Botón oculto por defecto en escritorio */
-.hamburger-toggle {
-  display: none;
-  background: transparent;
-  border: none;
-  cursor: pointer;
-  flex-direction: column;
-  gap: 5px;
-  padding: 5px;
-  z-index: 1001;
+.chatbox-whatsapp {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background-color: #25D366;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+  z-index: 1000;
+  transition: transform 0.3s ease, background-color 0.3s;
 }
 
-.hamburger-toggle .bar {
-  width: 25px;
-  height: 3px;
-  background-color: var(--text-primary);
-  border-radius: 2px;
-  transition: var(--transition);
-}
-
-/* Animación del ícono a una 'X' cuando está activo */
-.hamburger-toggle.is-active .bar:nth-child(1) {
-  transform: translateY(8px) rotate(45deg);
-}
-
-.hamburger-toggle.is-active .bar:nth-child(2) {
-  opacity: 0;
-}
-
-.hamburger-toggle.is-active .bar:nth-child(3) {
-  transform: translateY(-8px) rotate(-45deg);
-}
-
-/* --- Adaptación para Tablets y Celulares (<= 992px) --- */
-@media (max-width: 992px) {
-  .hamburger-toggle {
-    display: flex; /* Muestra el botón en móviles/tablets */
-  }
-
-  .main-nav {
-    display: block; /* Sobrescribe el display:none anterior */
-    position: fixed;
-    top: 70px; /* Se posiciona justo debajo del header */
-    left: 0;
-    width: 100%;
-    background-color: var(--bg-main);
-    border-bottom: 1px solid var(--border-subtle);
-    box-shadow: var(--shadow-hover);
-    padding: 2rem 0;
-    
-    /* Estado inicial: Oculto deslizándose hacia arriba */
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(-20px);
-    transition: var(--transition);
-  }
-
-  /* Estado Visible al hacer clic */
-  .main-nav.is-open {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
-  }
-
-  .nav-list {
-    flex-direction: column;
-    align-items: center;
-    gap: 1.5rem;
-  }
-
-  .nav-link {
-    font-size: 1.1rem;
-  }
+.chatbox-whatsapp:hover {
+  transform: translateY(-5px);
+  background-color: #20b858;
 }

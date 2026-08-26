@@ -163,13 +163,13 @@ p {
 .brand-logo {
   display: flex;
   align-items: center;
-  gap: 15px;
+  gap: 20px; /* Aumentamos un poco el gap para que respire con el logo más grande */
   text-decoration: none;
 }
 
 .logo-img {
   height: auto;
-  max-height: 60px;
+  max-height: 90px; /* Aumentamos el tope de 60px a 90px */
   width: auto;
   object-fit: contain;
 }
@@ -182,19 +182,20 @@ p {
 
 .brand-title {
   font-family: var(--font-sans);
-  font-size: 0.7rem;
-  letter-spacing: 1.5px;
+  font-size: 0.85rem; /* Aumentamos de 0.7rem a 0.85rem */
+  letter-spacing: 2px; /* Un poco más de tracking */
   text-transform: uppercase;
   color: #333333;
   font-weight: 700;
   line-height: 1;
+  margin-bottom: 5px; /* Separamos un poco "ESCRIBANA" del nombre */
 }
 
 .brand-name {
-  font-family: 'Dancing Script', cursive;
-  font-size: 2rem;
+  font-family: 'Dancing Script', cursive; /* Asegura la letra manuscrita original */
+  font-size: 3.2rem; /* Aumentamos el tamaño significativamente */
   font-weight: 700;
-  color: #7a6200;
+  color: var(--accent-gold); /* Usa el color dorado exacto de tu paleta (#D4AF37) */
   line-height: 1.1;
   margin-top: 2px;
 }
@@ -945,7 +946,22 @@ p {
     justify-content: center;
   }
 }
+@media (max-width: 768px) {
+  /* ... tus otros estilos ... */
+  
+  .logo-img {
+    max-height: 60px; /* Aumentamos de tu valor original de 42px a 60px */
+  }
+}
+@media (max-width: 768px) {
+  /* ... tus otros estilos de celular ... */
 
+  .brand-name {
+    font-family: 'Dancing Script', cursive; /* Mantenemos la manuscrita en móvil */
+    font-size: 2rem; /* Aumentamos de 1.35rem a 2rem para que también se vea grande en el teléfono */
+    color: var(--accent-gold); /* Mantenemos el dorado */
+  }
+}
 /* --- Celulares Pequeños (<= 576px) --- */
 @media (max-width: 576px) {
   h2 {
